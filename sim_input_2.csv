@@ -1,0 +1,24 @@
+Documentation (short)
+Title: Port Knocking Simulator
+Student: Mohammad Sanad - 776997766
+
+Abstract:
+A simple Python-based port-knocking simulator that listens to a sequence of ports.
+When a client connects to the correct sequence, the server grants access by creating a file.
+
+Requirements:
+- Python 3.x
+- No special libraries required
+
+Design:
+- PortKnockServer class handles listeners, per-IP sequences, timeout, and logging.
+- Configuration via config.json
+
+Testing:
+- Run server: python3 main.py --config config.json
+- Run client tester: python3 test_inputs/test_client.py
+
+Limitations & Future Work:
+- To manipulate firewall rules you need elevated privileges.
+- Could add GUI, blacklist, or persistent DB.
+

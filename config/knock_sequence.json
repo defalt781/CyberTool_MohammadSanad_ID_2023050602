@@ -1,0 +1,18 @@
+{
+  "sequences": [
+    {
+      "name": "admin_access",
+      "ports": [1111, 2222, 3333]
+    },
+    {
+      "name": "backup_access",
+      "ports": [4444, 5555]
+    }
+  ],
+  "timeout_seconds": 10,
+  "max_retries": 5,
+  "action": {
+    "type": "log",
+    "message": "ACCESS_GRANTED_FOR_{ip} (sequence={sequence})"
+  }
+}

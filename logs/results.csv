@@ -1,0 +1,8 @@
+timestamp_utc,ip,sequence,result,details
+2025-09-22T16:13:26.192317+00:00,192.168.1.10,admin_access,GRANTED,ACCESS_GRANTED_FOR_192.168.1.10 (sequence=admin_access)
+2025-09-22T16:35:56.761451+00:00,10.0.0.7,backup_access,GRANTED,ACCESS_GRANTED_FOR_10.0.0.7 (sequence=backup_access)
+2025-09-22T17:16:39.105609+00:00,10.0.0.7,backup_access,GRANTED,ACCESS_GRANTED_FOR_10.0.0.7 (sequence=backup_access)
+2025-09-22T17:17:17.548777+00:00,10.0.0.7,backup_access,GRANTED,ACCESS_GRANTED_FOR_10.0.0.7 (sequence=backup_access)
+2025-09-22T17:19:11.819183+00:00,192.168.1.10,admin_access,GRANTED,ACCESS_GRANTED_FOR_192.168.1.10 (sequence=admin_access)
+2025-09-22T18:03:32.217838+00:00,192.168.1.10,admin_access,GRANTED,ACCESS_GRANTED_FOR_192.168.1.10 (sequence=admin_access)
+2025-09-22T18:15:07.900599+00:00,10.0.0.7,backup_access,GRANTED,ACCESS_GRANTED_FOR_10.0.0.7 (sequence=backup_access)
